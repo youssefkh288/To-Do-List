@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e1f31, #2c3e50);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+}
+
+.todo-app {
+    background: #ffffff0d;
+    backdrop-filter: blur(10px);
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    height:50vh;
+ 
+}
+
+.todo-app h2 {
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.todo-app h2 img {
+    width: 30px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    background: #2a2d3e;
+    border-radius: 50px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #fff;
+    font-size: 16px;
+    padding: 14px 0;
+}
+
+button {
+    border: none;
+    padding: 14px 30px;
+    background: #00cec9;
+    color: #1e1e1e;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #00b894;
+    transform: translateY(-2px);
+}
+
+ul li {
+    background: #2a2d3e;
+    color: #fff;
+    padding: 14px 20px 14px 50px;
+    border-radius: 50px;
+    margin: 10px 0;
+    position: relative;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+ul li:hover {
+    background: #3c3f58;
+}
+
+ul li.checked {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+ul li::before {
+    content: '';
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-image: url('images/unchecked.png');
+    background-size: cover;
+    background-position: center;
+}
+
+ul li.checked::before {
+    background-image: url('images/checked.png');
+}
+
+ul li span {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    font-size: 20px;
+    text-align: center;
+    line-height: 28px;
+    border-radius: 50%;
+    color: #ccc;
+    transition: 0.2s;
+}
+
+ul li span:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ff7675;
+}
+
+@media (max-width: 500px) {
+    .todo-app {
+        padding: 20px 15px;
+    }
+
+    button {
+        padding: 12px 20px;
+    }
+
+    input {
+        font-size: 14px;
+    }
+
+    ul li {
+        font-size: 14px;
+        padding-left: 45px;
+    }
+}
